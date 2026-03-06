@@ -1,12 +1,1 @@
 Welcome to the botauto-lidar-userguide wiki!
-[_Footer.md](https://github.com/user-attachments/files/25805134/_Footer.md)
-[_Sidebar.md](https://github.com/user-attachments/files/25805135/_Sidebar.md)
-[API-Command-Reference.md](https://github.com/user-attachments/files/25805136/API-Command-Reference.md)
-[Error-Codes.md](https://github.com/user-attachments/files/25805137/Error-Codes.md)
-[Home.md](https://github.com/user-attachments/files/25805138/Home.md)
-[OT128-Specifications.md](https://github.com/user-attachments/files/25805139/OT128-Specifications.md)
-[push-wiki.sh](https://github.com/user-attachments/files/25805140/push-wiki.sh)
-[QT128C2X-Specifications.md](https://github.com/user-attachments/files/25805141/QT128C2X-Specifications.md)
-[Quick-Reference.md](https://github.com/user-attachments/files/25805142/Quick-Reference.md)
-[Sensor-Comparison.md](https://github.com/user-attachments/files/25805143/Sensor-Comparison.md)
-[Troubleshooting-Guide.md](https://github.com/user-attachments/files/25805145/Troubleshooting-Guide.md)
